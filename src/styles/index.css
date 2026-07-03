@@ -1,16 +1,6 @@
 @import './variables.css';
+@import './pill-button.css';
 @import 'tailwindcss';
-
-@theme {
-  --color-background: var(--color-background);
-  --color-foreground: var(--color-foreground);
-  --color-muted: var(--color-muted);
-  --color-accent: var(--color-accent);
-  --color-border: var(--color-border);
-
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
-}
 
 *,
 *::before,

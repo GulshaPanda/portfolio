@@ -1,0 +1,9 @@
+Place case study PDFs here.
+
+Expected file for the Claude project:
+  claude-decision-layer.pdf
+
+Export page 1 as an image and save to:
+  ../projects/claude-decision-layer-cover.jpg
+
+Then update coverImage in src/data/projects.ts.

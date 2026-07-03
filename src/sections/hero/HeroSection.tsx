@@ -1,3 +1,4 @@
-export function HeroSection() {
-  return null
-}
+export { HeroAboutSection as HeroSection } from './HeroAboutSection'
+export { HeroAboutSection } from './HeroAboutSection'
+export { HeroContent } from './HeroContent'
+export { HeroPortrait } from './HeroPortrait'

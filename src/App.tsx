@@ -1,7 +1,17 @@
-import { RouterProvider } from 'react-router-dom'
-
-import { router } from '@/router'
+import { Navbar } from '@/components/navbar'
+import { ContactSection } from '@/sections/contact'
+import { ExperienceSection } from '@/sections/experience'
+import { HeroAboutSection } from '@/sections/hero'
+import { ProjectsSection } from '@/sections/projects'
 
 export function App() {
-  return <RouterProvider router={router} />
+  return (
+    <>
+      <Navbar />
+      <HeroAboutSection />
+      <ExperienceSection />
+      <ProjectsSection />
+      <ContactSection />
+    </>
+  )
 }

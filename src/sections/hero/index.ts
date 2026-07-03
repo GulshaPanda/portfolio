@@ -1,1 +1,4 @@
-export { HeroSection } from './HeroSection'
+export { HeroAboutSection } from './HeroAboutSection'
+export { HeroAboutSection as HeroSection } from './HeroAboutSection'
+export { HeroContent } from './HeroContent'
+export { HeroPortrait } from './HeroPortrait'

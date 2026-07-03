@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap');
+
+.about-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.about__label {
+  display: block;
+  margin-bottom: 3rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #c1b6a0;
+}
+
+.about__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  min-width: 0;
+}
+
+.about__heading {
+  margin: 0;
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(1.875rem, 4vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.25;
+  color: #c1b6a0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.about__paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about__paragraph {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 1.8;
+  color: rgb(193 182 160 / 0.88);
+}
+
+.about__paragraph-title {
+  font-weight: 700;
+  color: #c1b6a0;
+}

@@ -1,3 +1,1 @@
-export function ProjectsSection() {
-  return null
-}
+export { Projects as ProjectsSection } from '@/components/Projects'

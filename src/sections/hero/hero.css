@@ -1,0 +1,126 @@
+.hero-heading {
+  font-family: 'Instrument Serif', serif;
+  color: #c1b6a0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.hero-body {
+  font-family: 'Inter', sans-serif;
+}
+
+.hero-connect-btn {
+  font-family: 'Inter', sans-serif;
+  border: 1.5px solid #c9a962;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.hero-connect-btn:hover {
+  background-color: rgba(201, 169, 98, 0.12);
+  transform: translateY(-1px);
+}
+
+
+.hero-visual {
+  position: relative;
+  width: fit-content;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: auto;
+  max-width: min(100%, 480px);
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center top;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.dots {
+  position: absolute;
+  /* 7×7 SVG (252×189): image masks cols 1–5 and rows 1–5; L reveals cols 6–7 + rows 6–7 */
+  left: calc(100% - 174px * 173.064 / 252);
+  top: calc(100% - 174px * 130.691 / 252);
+  z-index: 1;
+  width: 174px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 1024px) {
+  .hero-portrait {
+    width: 560px;
+    flex-shrink: 0;
+  }
+
+  .hero-image {
+    width: 470px;
+    max-width: 470px;
+  }
+
+  .dots {
+    width: 174px;
+  }
+}
+
+/* 768px–1199px: typography adjustments only */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero-content {
+    gap: 1.75rem;
+  }
+
+  .hero-content > p {
+    font-size: 1rem;
+    line-height: 1.625;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero-about .hero-heading {
+    font-size: 2.875rem !important;
+    line-height: 1.08;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .hero-about .hero-heading {
+    font-size: 3.25rem !important;
+    line-height: 1.08;
+  }
+}
+
+/* 1200px–1439px: slight typography scale-down */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .hero-content > p {
+    font-size: 1.0625rem;
+    line-height: 1.75;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1279px) {
+  .hero-about .hero-heading {
+    font-size: 3.25rem !important;
+    line-height: 1.08;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .hero-about .hero-heading {
+    font-size: 3.75rem !important;
+    line-height: 1.08;
+  }
+}
+
+/* <768px: single column stack */
+@media (max-width: 767px) {
+  .hero-portrait {
+    margin-inline: auto;
+  }
+}

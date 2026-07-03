@@ -5,7 +5,6 @@ import {
   FooterSection,
   HeroSection,
   ProjectsSection,
-  SkillsSection,
 } from '@/sections'
 
 export function HomePage() {
@@ -13,7 +12,6 @@ export function HomePage() {
     <>
       <HeroSection />
       <AboutSection />
-      <SkillsSection />
       <ProjectsSection />
       <ExperienceSection />
       <ContactSection />

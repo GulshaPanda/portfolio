@@ -1,0 +1,22 @@
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 14px 26px;
+  border: 1.5px solid transparent;
+  border-radius: 9999px;
+  background-color: #7d839e;
+  color: #000;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+.pill-btn:hover {
+  background-color: transparent;
+  border-color: #7d839e;
+  color: #fff;
+  transform: scale(1.03);
+}
