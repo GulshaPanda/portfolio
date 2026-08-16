@@ -70,4 +70,14 @@ export const projects: Project[] = [
       "A comprehensive teardown of Spotify's iOS experience, analyzing onboarding, personalization, premium conversion, billing recovery, and retention. The case study identifies friction across the user lifecycle and proposes product recommendations to improve Premium retention while respecting Apple's platform constraints.",
     actions: [{ label: '📄 Read Case Study', href: '/case-studies/spotify-teardown.pdf' }],
   },
+  {
+    id: 'swiggy-teardown',
+    title: 'Swiggy Food Delivery Teardown',
+    subtitle: 'Product Strategy & Teardown',
+    coverImage: '/projects/swiggy-teardown-cover.png',
+    tags: ['Product Strategy', 'UX Research', 'Product Teardown', 'MVP'],
+    description:
+      "Redesigning Swiggy's food delivery experience through proactive exception management, clearer communication, and earlier intervention.",
+    actions: [{ label: 'Read Teardown', href: '/case-studies/SwiggyTeardown.pdf' }],
+  },
 ]
