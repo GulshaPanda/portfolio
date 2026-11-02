@@ -98,7 +98,6 @@ export function Navbar() {
         <div className="flex h-20 items-center justify-between">
           <a href="#home" className="no-underline">
             <div className="logo">
-              <div className="logo-by">By</div>
               <div className="logo-name">Gulsha Panda</div>
             </div>
           </a>

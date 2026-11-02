@@ -25,7 +25,7 @@ export function ExperienceSection() {
             Experience
           </h2>
           <p className="experience__subtitle">
-            Where software engineering evolved into product thinking.
+            From analysing products to building them.
           </p>
         </header>
 

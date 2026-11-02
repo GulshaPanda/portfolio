@@ -9,6 +9,6 @@ export const EDITORIAL_PARAGRAPHS = [
   },
   {
     title: 'Bridge.',
-    body: 'My background in software testing and product management allows me to connect engineering, business, and users so teams stay aligned around solving meaningful problems.',
+    body: 'Two years as a Product Analyst on IKEA\'s global HR platform taught me to sit between engineering, business, and users: tracing data, sharpening requirements, and keeping teams focused on the right problem.',
   },
 ] as const
