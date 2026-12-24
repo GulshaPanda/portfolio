@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/react'
+
 import { Navbar } from '@/components/navbar'
 import { ContactSection } from '@/sections/contact'
 import { ExperienceSection } from '@/sections/experience'
@@ -12,6 +14,7 @@ export function App() {
       <ExperienceSection />
       <ProjectsSection />
       <ContactSection />
+      <Analytics />
     </>
   )
 }
